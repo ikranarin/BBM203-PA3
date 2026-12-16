@@ -1,0 +1,65 @@
+Artifact 50 added.
+Artifact 30 added.
+Artifact 70 added.
+Artifact 20 added.
+Artifact 40 added.
+Artifact 60 added.
+Artifact 80 added.
+Error: Artifact 50 already exists.
+Researcher Ayse hired.
+Researcher Mehmet hired.
+Researcher Zeynep hired.
+Researcher Can hired.
+Artifact 50 assigned to Ayse.
+Artifact 80 assigned to Ayse.
+Error: Researcher Ayse is at full capacity.
+Error: Artifact 50 already assigned.
+Artifact 30 assigned to Mehmet.
+Artifact 70 assigned to Zeynep.
+Ayse supervises 2 artifacts.
+=== MATCH_RARITY 7 ===
+50 GoldenMask 9 129 ASSIGNED:Ayse
+70 JadeAmulet 7 97 ASSIGNED:Zeynep
+80 CrystalSkull 10 210 ASSIGNED:Ayse
+Unassigned artifacts:
+20 ClayPot 2 15
+40 SilverCoin 5 45
+60 IvoryComb 6 70
+Artifact 80 returned by Ayse.
+Error: Artifact 80 is not assigned to Mehmet.
+Researcher Zeynep fired.
+Artifact 30 removed.
+=== SYSTEM STATISTICS ===
+Artifacts: 6
+Researchers: 3
+Average rarity: 6
+Average load: 0
+Researchers:
+Can 2 0
+Ayse 2 1
+Mehmet 3 0
+Artifacts:
+20 ClayPot 2 15 UNASSIGNED
+40 SilverCoin 5 45 UNASSIGNED
+60 IvoryComb 6 70 UNASSIGNED
+80 CrystalSkull 10 210 UNASSIGNED
+70 JadeAmulet 7 97 UNASSIGNED
+50 GoldenMask 9 129 Ayse
+All artifacts returned by Ayse.
+=== SYSTEM STATISTICS ===
+Artifacts: 6
+Researchers: 3
+Average rarity: 6
+Average load: 0
+Researchers:
+Can 2 0
+Ayse 2 0
+Mehmet 3 0
+Artifacts:
+20 ClayPot 2 15 UNASSIGNED
+40 SilverCoin 5 45 UNASSIGNED
+60 IvoryComb 6 70 UNASSIGNED
+80 CrystalSkull 10 210 UNASSIGNED
+70 JadeAmulet 7 97 UNASSIGNED
+50 GoldenMask 9 129 UNASSIGNED
+All data cleared.
